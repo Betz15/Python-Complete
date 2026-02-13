@@ -1,0 +1,32 @@
+[
+    {
+        "id": "ORD-001",
+        "cliente": "Betzabet",
+        "total": 1250.00,
+        "items": 3
+    },
+    {
+        "id": "ORD-002",
+        "cliente": "Gabriela",
+        "total": 450.25,
+        "items": 1
+    },
+    {
+        "id": "ORD-003",
+        "cliente": "Alicia",
+        "total": 3500.00,
+        "items": 10
+    },
+    {
+        "id": "ORD-004",
+        "cliente": "Falla",
+        "total": "error_de_tipo",
+        "items": 0
+    },
+    {
+        "id": "ORD-005",
+        "cliente": "Negativo",
+        "total": -100.00,
+        "items": 1
+    }
+]

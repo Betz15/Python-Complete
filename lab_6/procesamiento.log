@@ -1,0 +1,3 @@
+2026-02-10 15:25:10,081 - INFO - Iniciando lectura de: pedidos.csv
+2026-02-10 15:25:10,087 - INFO - Proceso completado. Total ventas: $2200.50
+2026-02-10 15:25:10,089 - INFO - Archivo guardado en: reporte_final.json

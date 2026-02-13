@@ -1,0 +1,26 @@
+{
+    "fecha_proceso": "2026-02-10T15:25:10.087911",
+    "total_ventas": 2200.5,
+    "detalle": [
+        {
+            "id": "CLI-001",
+            "producto": "Laptop Pro",
+            "subtotal": 1200.5
+        },
+        {
+            "id": "CLI-002",
+            "producto": "Teclado Mecanico",
+            "subtotal": 300.0
+        },
+        {
+            "id": "CLI-001",
+            "producto": "Monitor 4K",
+            "subtotal": 450.0
+        },
+        {
+            "id": "CLI-003",
+            "producto": "Mouse Inalambrico",
+            "subtotal": 250.0
+        }
+    ]
+}
